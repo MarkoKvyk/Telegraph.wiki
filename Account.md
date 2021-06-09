@@ -1,5 +1,3 @@
-# Account
-
 1. [Create account](#create-account)
 1. [Edit account info](#edit-account-info)
 1. [Get account info](#get-account-info)
