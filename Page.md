@@ -14,36 +14,9 @@ _[Telegraph documentation](https://telegra.ph/api#createPage)_
 ```C#
 var nodes = new List<Node>  //Page is an array of nodes
 {
-  new Node()
-  {
-    Tag = TagEnum.H3,
-    Children = new List<Node>()
-    {
-      new Node()
-      {
-        Value = "Test header"
-      }
-    }
-  },
-  new Node()
-  {
-    Tag = TagEnum.P,
-    Children = new List<Node>()
-    {
-      new Node()
-      {
-        Value = "Hello, World!"
-      }
-    }
-  },
-  new Node()
-  {
-    Tag = TagEnum.Img,
-    Artibutes = new TagAttributes()
-    {
-      Src = "https://telegra.ph/images/logo.png"
-    },
-  }
+    Node.H3("Test header"),
+    Node.P("Hello, World!"),
+    Node.ImageFigure("https://telegra.ph/images/logo.png", "Logo"),
 };
 
 var client = new TelegraphClient(accessToken);
@@ -63,36 +36,9 @@ _[Telegraph documentation](https://telegra.ph/api#editPage)_
 ```C#
 var nodes = new List<Node>  //Page is an array of nodes
 {
-  new Node()
-  {
-    Tag = TagEnum.H3,
-    Children = new List<Node>()
-    {
-      new Node()
-      {
-        Value = "Changed Test header"
-      }
-    }
-  },
-  new Node()
-  {
-    Tag = TagEnum.P,
-    Children = new List<Node>()
-    {
-      new Node()
-      {
-        Value = "Hello, World!"
-      }
-    }
-  },
-  new Node()
-  {
-    Tag = TagEnum.Img,
-    Artibutes = new TagAttributes()
-    {
-      Src = "https://telegra.ph/images/logo.png"
-    },
-  }
+    Node.H3("Test header"),
+    Node.P("Hello, World!"),
+    Node.ImageFigure("https://telegra.ph/images/logo.png", "Logo"),
 };
 
 var client = new TelegraphClient(accessToken);
